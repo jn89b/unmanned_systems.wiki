@@ -9,7 +9,7 @@ This Wiki is for students who are taking the University of Missouri - Kansas Cit
 4. [Working with Turtlebot](#Working with Turtlebot)
 
 
-## Example
-## Example2
-## Third Example
-## [Fourth Example](http://www.fourthexample.com) 
+## How to install ROS
+## Building Scripts
+## How does a launch file work
+## [Working with Turtlebot](http://www.fourthexample.com) 
