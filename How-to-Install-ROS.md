@@ -44,6 +44,8 @@ mkdir -p ~/catkin_ws/src
 ```
 
 Once you do that initialize the workspace by doing the following:
+
+
 ```
 cd ../
 catkin init
