@@ -78,6 +78,18 @@ catkin build
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_build_turtlebot.PNG]]
 
+To actually source or tell ROS to use your turtlebot packages enter this:
+```
+source devel/setup.bash
+```
 
+## Saving Time 
+To save time and not have to source in every terminal we can add this in our ~/.bashrc file
 
+Do the following, you can use gedit, vim, nano or code and add ~/catkin_ws/devel/setup.bash to the end of your bash file
+```
+gedit ~/.bashrc 
+```
+
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
 
