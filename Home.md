@@ -3,7 +3,7 @@ Welcome to the unmanned_systems wiki!
 This Wiki is for students who are taking the University of Missouri - Kansas City's Unmanned Systems Course. 
 
 # Table of Contents
-1. [How to set up Virtual Machine for Ubuntu for Windows] (https://github.com/jn89b/unmanned_systems/wiki/How-to-Install-ROS)
+1. [How to set up Virtual Machine for Ubuntu for Windows] (https://github.com/jn89b/unmanned_systems/wiki/How-to-Install-Virtual-Machine-for-Ubuntu-with-Windows)
 2. [How to install ROS](https://github.com/jn89b/unmanned_systems/wiki/How-to-Install-ROS)
 2. [Building ROS Packages](https://github.com/jn89b/unmanned_systems/wiki/Building-ROS-Packages)
 3. [How does a launch file work](#How does a launch file work)
