@@ -51,6 +51,8 @@ cd ../
 catkin init
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_init.PNG]]
+
 It should you this:
+
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_init_show.PNG]]
 
