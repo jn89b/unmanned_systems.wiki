@@ -29,7 +29,9 @@ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 sudo apt-get install python-catkin-tools
 ```
 
-## Install Turtlebot
+## Making a directory and installing Turtlebot
+
+### Making a Directory
 Make a folder directory called "catkin_ws" by entering this following command
 ```
 mkdir -p ~/catkin_ws/src
@@ -52,7 +54,30 @@ catkin init
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_init.PNG]]
 
-It should you this:
+It should give you this:
 
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_init_show.PNG]]
+
+### Installing Turtlebot
+Once you have set up the catkin_ws environment we will build the turtlebot repo
+do the following:
+```
+cd catkin_ws/src
+git clone https://github.com/ROBOTIS-GIT/turtlebot3.git
+git clone https://github.com/ROBOTIS-GIT/turtlebot3_simulations
+```
+
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/git_clone_turtlebot3.PNG]]
+
+After, go back to the top level directory of catkin_ws, install all dependencies, and then build the code:
+
+```
+cd ../
+rosdep install --from-paths src --ignore-src -r -y 
+catkin build 
+```
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_build_turtlebot.PNG]]
+
+
+
 
