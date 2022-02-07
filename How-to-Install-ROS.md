@@ -29,3 +29,5 @@ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 sudo apt-get install python-catkin-tools
 ```
 
+## Install Turtlebot
+
