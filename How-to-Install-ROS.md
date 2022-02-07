@@ -30,4 +30,22 @@ sudo apt-get install python-catkin-tools
 ```
 
 ## Install Turtlebot
+Make a folder directory called "catkin_ws" by entering this following command
+```
+mkdir -p ~/catkin_ws/src
 
+```
+
+Afterwards go inside the directory and then make a src directory:
+```
+cd catkin_ws/ 
+mkdir -p ~/catkin_ws/src
+
+```
+
+Once you do that initialize the workspace by doing the following:
+```
+cd ../
+catkin init
+```
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_init.PNG]]
