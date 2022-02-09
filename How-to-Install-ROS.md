@@ -85,12 +85,23 @@ source devel/setup.bash
 
 ## Saving Time 
 To save time and not have to source in every terminal we can add this in our ~/.bashrc file
-
-Do the following, you can use gedit, vim, nano or code and add ~/catkin_ws/devel/setup.bash to the end of your bash file
 ```
 gedit ~/.bashrc 
 ```
+Do the following, you can use gedit, vim, nano or code and add ~/catkin_ws/devel/setup.bash to the end of your bash file, this will also add the turtlebot model when you turtlebot launch your file
+
+```
+source /home/justin/catkin_ws/devel/setup.bash
+export TURTLEBOT3_MODEL=burger
+```
+
+## Testing Out Turtlebot3 Simulations 
+After that:
+```
+```
 
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
+
+
 
 Once you are done you are finally ready to build our unmanned_systems package
