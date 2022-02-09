@@ -98,6 +98,7 @@ export TURTLEBOT3_MODEL=burger
 ## Testing Out Turtlebot3 Simulations 
 After that:
 ```
+roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
 
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
