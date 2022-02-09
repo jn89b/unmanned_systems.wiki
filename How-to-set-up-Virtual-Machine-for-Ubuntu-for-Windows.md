@@ -27,3 +27,21 @@ export LIBGL_ALWAYS_INDIRECT=0
 export WSL_HOST_IP=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2}')
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/x11_forwarding.PNG]]
+
+
+## How to Use X11 to view Linux GUI 
+1. Open up XLaunch on your Windows Side and on the Display Settings set the Display number to 0
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/xlaunch.PNG]] 
+
+2. For the client just ignore that and click on Next
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/x11_client.PNG]]
+
+3. In the extra settings **check off native GL** and **check on Disable access control** 
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/x11_extra_settings.PNG]] 
+
+4. Once done hit next and "Finish" the parameter inputs 
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/x11_gedit.PNG]]
+5. To test if this works open up Windows Terminal and go to your respective Ubuntu version 
+
+6. On the command line type gedit, you might have to install it but once installed it should show gedit
+ 
