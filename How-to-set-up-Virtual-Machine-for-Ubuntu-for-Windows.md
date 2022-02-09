@@ -10,16 +10,16 @@ https://goulet.dev/posts/how-to-set-windows-terminal-starting-directory/
 
 ## Download X Server
 
-4. Once you are done, download Windows X Server, this will allow you to see RVIZ and Gazebo from WSL2 to your Windows OP
+1. Once you are done, download Windows X Server, this will allow you to see RVIZ and Gazebo from WSL2 to your Windows OP
 https://sourceforge.net/projects/vcxsrv/
 
-5. After that open up Windows Terminal, and enter in the command line: 
+2. After that open up Windows Terminal, and enter in the command line: 
 ```
 code ~/.bashrc
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/bash_rc.PNG]]
 
-6. This should pop up Visual Studio Code and your bashrc file now add the following lines at the **end of your bashrc file**. This line of code will connect the gui interface with Windows OS:
+3. This should pop up Visual Studio Code and your bashrc file now add the following lines at the **end of your bashrc file**. This line of code will connect the gui interface with Windows OS:
 ```
 #this is for display and using X11 forwarding
 export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0
