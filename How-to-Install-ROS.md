@@ -93,3 +93,4 @@ gedit ~/.bashrc
 
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
 
+Once you are done you are finally ready to build our unmanned_systems package
