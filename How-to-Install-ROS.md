@@ -92,7 +92,7 @@ Do the following, you can use gedit, vim, nano or code and add ~/catkin_ws/devel
 
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
 ```
-source /home/justin/catkin_ws/devel/setup.bash
+source ~/catkin_ws/devel/setup.bash
 export TURTLEBOT3_MODEL=burger
 ```
 
