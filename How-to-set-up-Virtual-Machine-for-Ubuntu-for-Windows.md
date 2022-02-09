@@ -7,6 +7,9 @@ https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:
 3. After that follow this  tutorial to setup your directory:
 https://goulet.dev/posts/how-to-set-windows-terminal-starting-directory/
 
+
+## Download X Server
+
 4. Once you are done, download Windows X Server, this will allow you to see RVIZ and Gazebo from WSL2 to your Windows OP
 https://sourceforge.net/projects/vcxsrv/
 
