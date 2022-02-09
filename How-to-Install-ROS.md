@@ -38,13 +38,6 @@ mkdir -p ~/catkin_ws/src
 
 ```
 
-Afterwards go inside the directory and then make a src directory:
-```
-cd catkin_ws/ 
-mkdir -p ~/catkin_ws/src
-
-```
-
 Once you do that initialize the workspace by doing the following:
 
 
