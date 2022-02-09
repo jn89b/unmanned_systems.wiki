@@ -90,6 +90,7 @@ gedit ~/.bashrc
 ```
 Do the following, you can use gedit, vim, nano or code and add ~/catkin_ws/devel/setup.bash to the end of your bash file, this will also add the turtlebot model when you turtlebot launch your file
 
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
 ```
 source /home/justin/catkin_ws/devel/setup.bash
 export TURTLEBOT3_MODEL=burger
@@ -100,9 +101,5 @@ After that:
 ```
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
-
-[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/source_catkin.PNG]]
-
-
 
 Once you are done you are finally ready to build our unmanned_systems package
