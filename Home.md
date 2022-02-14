@@ -12,6 +12,7 @@ This Wiki is for students who are taking the University of Missouri - Kansas Cit
 
 ## How to set up Virtual Machine for Ubuntu for Windows
 ## How to install ROS
+## How to make a ROS Script (Python)
 ## Building Scripts
 ## How does a launch file work
 ## [Working with Turtlebot](http://www.fourthexample.com) 
