@@ -6,10 +6,12 @@ cd catkin_ws/src/unmanned_systems/scripts
 ```
 
 After that code your ROS Script, in this example we will be using our "boilerplate.py" script **HINT HINT** this script gives you a good structure on how to code your ROS Scripts in Python, so use this when you develop your control for your Homework
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/building_boiler_plate.PNG]]
 
 
-Once you have finished your code save it and then open up the "CMakeLists.txt" and add the following:
-
+Once you have finished your code save it and then open up the "CMakeLists.txt" and add the following under "catkin_install_python":
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/cmakelist.PNG]]
 ```
 scripts/boilerplate.py
 ```
+
