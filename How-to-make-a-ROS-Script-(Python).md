@@ -20,5 +20,10 @@ scripts/boilerplate.py
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/cmakelist.PNG]]
 
+After you build your scripts 
+```
+catkin build unmanned_systems
+```
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/catkin_build_unmanned_systems.PNG]]
 
 
