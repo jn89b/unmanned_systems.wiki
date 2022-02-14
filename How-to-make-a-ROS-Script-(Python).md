@@ -20,7 +20,7 @@ scripts/boilerplate.py
 ```
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/cmakelist.PNG]]
 
-After you build your scripts 
+After that, compile/build your scripts with this following command
 ```
 catkin build unmanned_systems
 ```
