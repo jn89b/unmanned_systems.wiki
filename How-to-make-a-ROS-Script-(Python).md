@@ -15,9 +15,10 @@ After that code your ROS Script, in this example we will be using our "boilerpla
 [[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/building_boiler_plate.PNG]]
 
 Once you have finished your code save it and then open up the "CMakeLists.txt" and add the following under "catkin_install_python":
-[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/cmakelist.PNG]]
 ```
 scripts/boilerplate.py
 ```
+[[https://github.com/jn89b/unmanned_systems/blob/main/unmanned_systems/images/cmakelist.PNG]]
+
 
 
