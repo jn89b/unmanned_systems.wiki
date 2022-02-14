@@ -10,10 +10,13 @@ This will take you into your "source" file folder/repo directory we will now clo
 git clone https://github.com/jn89b/unmanned_systems.git
 ```
 
-After that go back into your top level directory and install any dependencies
+After that go back into your top level directory and install any dependencies you need
 ```
 rosdep install --from-paths src --ignore-src -r -y
+catkin build unmanned_systems 
 ```
+
+Once this is done you should be, good to go! 
 
 
 
